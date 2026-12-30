@@ -2,26 +2,28 @@
 <head></head>
 <body>
 <div>
+
 <input placeholder="Enter First Number" id="one" onkeyup="update()" >
-<h4 id="h41" ></h4><br>
+<h4 id="h41" ></h4>
 
 
 <input placeholder="Enter Second Number" id="two" onkeyup="update1()">
-<h4 id="h42" ></h4><br>
+<h4 id="h42" ></h4>
 
 
 <button onclick="calculate()">Calculate</button>
+
 <button onclick="change()">Change Color</button>
-<br>
+
 <p id="result"></p>
+
 </div>
 
 <section id="sec">
     <h1>hello</h1>
-   
     <button onclick="setbox()">Set Box</button>
      <div id="third"></div>
-    
+
 </section>
 
 
@@ -34,6 +36,7 @@
     input{
         padding: 10px;
         margin: 5px;
+        border:none;
     }
 
 
@@ -85,28 +88,32 @@ let y= confirm(`${x} is your name?`);
     }
 
 
-      function update(){
-            h41.textContent=firstNumber.value;
-        }
-        function update1(){
-            h42.textContent=SecondNumber.value;
-        }
+function update(){
+    h41.textContent=firstNumber.value;
+}//for first input hover
 
 
 
+function update1(){
+   h42.textContent=SecondNumber.value;
+ }//for seconf input hover
 
-    function change(){
+
+
+function change(){
         let sec = document.getElementById("sec");
         sec.style.backgroundColor="rgb(10, 158, 15";
     }
 
-    function setbox(){
+
+function setbox(){
         let box=document.createElement("h1");
         box.textContent="hello";
         third.appendChild(box);
-    }
+}
+
     console.log(x);
-     console.log(y);
+    console.log(y);
 
 
      let person = 1 ;
