@@ -18,4 +18,4 @@ button.addEventListener('click',(event)=>
 
 let wel=document.getElementById("welcome")
 wel.textContent=`Welcome ${promt}`;
-wel.style.accentColor="blue";
+

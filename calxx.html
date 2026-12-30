@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<head></head>
+<body>
+<div>
+<input placeholder="Enter First Number" id="one" onkeyup="update()" >
+<h4 id="h41" ></h4><br>
+
+
+<input placeholder="Enter Second Number" id="two" onkeyup="update1()">
+<h4 id="h42" ></h4><br>
+
+
+<button onclick="calculate()">Calculate</button>
+<button onclick="change()">Change Color</button>
+<br>
+<p id="result"></p>
+</div>
+
+<section id="sec">
+    <h1>hello</h1>
+   
+    <button onclick="setbox()">Set Box</button>
+     <div id="third"></div>
+    
+</section>
+
+
+<style>
+    div{
+        text-align: center;
+        margin-top: 100px;
+        padding: 20px;
+    }
+    input{
+        padding: 10px;
+        margin: 5px;
+    }
+
+
+    #sec{
+        background-color: rgb(158, 158, 158);
+        width: 100%;
+        height:200px;
+        padding: 10px;
+        margin: 0px;
+    }
+    .box{
+        background-color: rgb(212, 18, 18);
+        width: 10%;
+        height:20px;
+        padding: 10px;
+        margin: 0px;
+    }
+</style>
+
+
+    <script>
+
+//alert("This is alert !!!");
+
+let x=prompt("enter your name");
+let y= confirm(`${x} is your name?`);
+
+
+        let firstNumber = document.getElementById("one");
+        let SecondNumber =document.getElementById("two");
+
+
+        function calculate() {
+       
+        let fn=Number(firstNumber.value)
+        let sn= Number(SecondNumber.value)
+
+        let result = fn + sn;
+
+        document.getElementById("result").textContent = result;
+        
+        //console.log(result.value)
+        console.log(firstNumber.value)
+        console.log(SecondNumber.value)
+        console.log(fn)
+        console.log(result)
+        let rr =document.getElementById("result");
+        console.log(rr.textContent)
+    }
+
+
+      function update(){
+            h41.textContent=firstNumber.value;
+        }
+        function update1(){
+            h42.textContent=SecondNumber.value;
+        }
+
+
+
+
+    function change(){
+        let sec = document.getElementById("sec");
+        sec.style.backgroundColor="rgb(10, 158, 15";
+    }
+
+    function setbox(){
+        let box=document.createElement("h1");
+        box.textContent="hello";
+        third.appendChild(box);
+    }
+    console.log(x);
+     console.log(y);
+
+
+     let person = 1 ;
+    //  console.log(person);
+     person = (60 >person && person>18)?"Adult":(person>60)?"Old age":"Children";
+     console.log(person);
+    
+
+    </script>
+</body>
