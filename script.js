@@ -13,7 +13,7 @@ button.addEventListener('click',(event)=>
  button.style.height="100px";
  button.style.border="none";
  button.style.borderRadius="20px";
- button.style.boxShadow="10px 0px 10px 10px black";
+ button.style.boxShadow="10px 0px 0px 10px black";
 });
 
 let wel=document.getElementById("welcome")
